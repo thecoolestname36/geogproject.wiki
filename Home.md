@@ -1,0 +1,1 @@
+[Here is a paper I wrote describing the purpose of the program ( link to google document ).](https://docs.google.com/document/d/1NWVw_pLPIwPngd9_YMPjyQgaTYaHOx9AtvhMPOPhv6c/edit?usp=sharing)
